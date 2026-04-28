@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #060508; /* El negro profundo que te gusta */
+  color: white;
+  overflow: hidden;
+}
